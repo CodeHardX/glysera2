@@ -3,6 +3,7 @@ import ItemRegister from "./ItemRegister";
 import ItemManage from "./ItemManage";
 import ItemQuery from "./ItemQuery";
 import ItemLogout from "./ItemLogout";
+import ItemUser from "./ItemUser";
 import ToggleBtn from "./ToggleBtn";
 import { Link } from "react-router-dom";
 
@@ -26,6 +27,11 @@ function Menu(){
           <li>
             <Link to="/QueryPage" className={styles.link}>
               <ItemQuery/>
+            </Link>
+          </li>
+          <li>
+            <Link to ="/UserPage" className={styles.link}>
+            <ItemUser/>
             </Link>
           </li>
           <li className={styles.logout}>

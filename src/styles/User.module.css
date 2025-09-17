@@ -1,0 +1,17 @@
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+}
+
+.cabecalho th {
+  border: 1px solid #ddd;
+  padding: 8px;
+  background-color: #f4f4f4;
+  text-align: left;
+}
+
+.linha td {
+  border: 1px solid #ddd;
+  padding: 8px;
+}
